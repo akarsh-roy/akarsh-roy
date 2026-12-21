@@ -5,7 +5,7 @@
 - **What:** replaced the "GTM outbound" and "What I work with" sections with one "What I know" table, and broadened the intro line.
 - **Why:** Akarsh said the outbound section was too narrow and asked for overall knowledge.
 - **Evidence:** facts come from the public profile and skills map in `aeo-marketing-engineer`, and from `openbot-marketing-team`.
-- **Status:** in a pull request, waiting for Akarsh's yes.
+- **Status:** published with Akarsh's yes.
 - **Undo:** revert this pull request.
 
 ## 2026-12-21 22:19 IST · Claude Code (Opus 5.5) for Akarsh
