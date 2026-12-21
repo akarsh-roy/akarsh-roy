@@ -1,6 +1,6 @@
 # Hi, I'm Akarsh Roy
 
-I'm a performance marketer who builds AI search tools. I spent three years in paid search and social at Omnicom (IPG) and Dentsu, managing up to ₹8+ crore (about $0.9M) a month. Now I work on answer engine optimization (AEO): getting a brand named when buyers ask ChatGPT, Gemini, Perplexity or Google's AI. I also build go-to-market (GTM) outbound: AI agents that find companies, score them and write researched emails.
+I'm a performance marketer who builds AI search tools. I spent three years in paid search and social at Omnicom (IPG) and Dentsu, managing up to ₹8+ crore (about $0.9M) a month. Now I work on answer engine optimization (AEO): getting a brand named when buyers ask ChatGPT, Gemini, Perplexity or Google's AI. I work across go-to-market (GTM): paid media, AI search, outbound, content and measurement.
 
 ## Start here
 
@@ -12,26 +12,16 @@ I'm a performance marketer who builds AI search tools. I spent three years in pa
 | [**AI content pipeline**](https://github.com/akarsh-roy/ai-content-pipeline) | Short AI videos from one shot list, using ComfyUI on a rented GPU and Higgsfield. Tested on stand-in servers, not yet live |
 | [**Marketing engineer log**](https://github.com/akarsh-roy/aeo-marketing-engineer) | What I'm learning and building, including a weekly Google Ads and Meta Ads check |
 
-## GTM outbound
+## What I know
 
-I set up AI agents that run outbound from finding a company to the last follow-up:
-
-1. **Find:** pull companies from startup directories, their own sites and founders' public posts.
-2. **Score:** rate each one out of 100 against a written ideal customer profile. A signal without a link to prove it scores 0, and only the top two tiers get an email.
-3. **Research:** check the company's site that day, find one real problem and confirm it by eye.
-4. **Write:** send a plain-text email under 120 words, with one finding and one easy question.
-5. **Follow up:** up to three more emails over about three weeks. Any reply stops the sequence.
-
-Volume is low on purpose: up to 5 new people a day, at published work addresses only.
-
-**See how it works:** [outreach method](https://github.com/akarsh-roy/openbot-marketing-team/blob/main/outreach/README.md) · [account scoring](https://github.com/akarsh-roy/openbot-marketing-team/blob/main/opportunities/README.md) · [scoring rubric](https://github.com/akarsh-roy/openbot-marketing-team/blob/main/opportunities/scoring.json)
-
-## What I work with
-
-- **Paid media:** Google Ads, Microsoft Ads, SA360, Apple Search Ads, Meta
-- **Outbound:** ideal customer profiles, account scoring, cold email and follow-up sequences
-- **Measurement:** GA4, Adobe Analytics, AppsFlyer
-- **Building:** Python, Google Apps Script and Claude Code. I build with AI and I'm not a professional developer
+| Area | What I can do |
+|---|---|
+| **Paid media** | Plan, run and pace search, social and app campaigns on Google, Microsoft, Apple Search Ads, Meta, TikTok, LinkedIn, X, Pinterest, Snapchat and Reddit |
+| **AI search (AEO)** | Check whether AI assistants can read a site, compare how often they name a brand and its rivals, and turn the gaps into a fix list |
+| **GTM and outbound** | Define the ideal customer, find and score accounts, research them, and write cold emails and follow-ups |
+| **Content and creative** | Research competitors' ads, find angles they miss, and turn them into briefs, ad concepts, social posts and short AI videos |
+| **Measurement** | Report in GA4, Adobe Analytics, SA360 and AppsFlyer, and trace changes in CPA and ROAS back to their cause |
+| **AI agents and tools** | Build marketing agents and tools with Claude Code, Python and Google Apps Script. I build with AI and I'm not a professional developer |
 
 B.E. in Computer Science. Based in Pune, India.
 
