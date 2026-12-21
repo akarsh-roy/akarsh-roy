@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21 21:08 IST · Claude Code (Opus 5.5) for Akarsh
+
+- **What:** added the OpenBot marketing team to the profile.
+- **Why:** Akarsh asked to publish it and show it to a founder.
+- **Status:** published with Akarsh's yes.
+- **Undo:** revert this pull request.
+
 ## 2026-12-21 20:50 IST · Claude Code (Opus 5.5) for Akarsh
 
 - **What:** added the AI content pipeline to the profile. Made `TheMarketingEngineer` private.
