@@ -5,7 +5,7 @@
 - **What:** added a GTM outbound section, a line in the intro and an outbound line under "What I work with".
 - **Why:** Akarsh asked for more about GTM outbound.
 - **Evidence:** every step comes from the `outreach/` and `opportunities/` pages in `openbot-marketing-team`.
-- **Status:** in a pull request, waiting for Akarsh's yes.
+- **Status:** published with Akarsh's yes.
 - **Undo:** revert this pull request.
 
 ## 2026-12-21 21:14 IST · Claude Code (Opus 5.5) for Akarsh
