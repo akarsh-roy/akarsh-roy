@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21 20:50 IST · Claude Code (Opus 5.5) for Akarsh
+
+- **What:** added the AI content pipeline to the profile. Made `TheMarketingEngineer` private.
+- **Why:** Akarsh asked for both.
+- **Status:** waiting for Akarsh's review in the pull request.
+- **Undo:** revert this pull request; make the repo public again in its settings.
+
 ## 2026-12-21 20:42 IST · Claude Code (Opus 5.5) for Akarsh
 
 - **What:** added the profile intro. Earlier the same day, archived `brand-competitor-Mentions-citing-on-AI-Answer-Engine` and pointed it to `ai-visibility-tracker`.
